@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Mode",
+  "version": "1.0",
+  "description": "A simple extension to track time on distracting sites and send an alert.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "notifications",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon.jpg"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [ "panic.html"],
+      "matches": [ "<all_urls>" ]
+    }
+  ]
+}
